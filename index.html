@@ -155,30 +155,67 @@
       border-right: 2px solid var(--color-gold);
       display: flex;
       flex-direction: column;
-      align-items: center;
-      padding: 16px 0 0;
-      gap: 10px;
+      /*
+        flex-start, not center. The pills all begin at the same left edge
+        so that when one stretches on hover it opens out to the right,
+        rather than growing from its middle in both directions.
+        The 5px left padding keeps the resting position exactly where the
+        centred version had it: 72px sidebar minus a 62px pill = 5px each side.
+      */
+      align-items: flex-start;
+      padding: 16px 0 0 5px;
+      gap: 8px;
     }
 
-    /* Side nav pills — 20% bigger than before (was 52px wide, 8px+4px padding) */
+    /*
+      SIDE NAV PILLS
+
+      At rest each pill is 62px wide and shows a short form of the page
+      name. Hovering stretches it to the right and swaps in the full name.
+
+      How the stretch works: CSS cannot animate a width from a fixed size
+      to "however wide the text needs to be". So both labels live inside
+      the pill and their max-width is animated instead — the short form
+      closes to zero as the full name opens from zero. The pill is sized by
+      its contents, so it follows along, and min-width stops it collapsing
+      narrower than 62px as the two labels cross over.
+    */
     .side-pill {
-      width: 62px;
+      /*
+        position + z-index let the stretched pill sit over the hero text
+        instead of being painted underneath it.
+      */
+      position: relative;
+      z-index: 5;
+      min-width: 62px;
+      width: fit-content;
       display: flex;
-      flex-direction: column;
+      flex-direction: row;
       align-items: center;
       justify-content: center;
       border-radius: 4px;
       padding: 10px 4px;
       cursor: pointer;
       text-decoration: none;
-      transition: filter var(--transition-fast), transform var(--transition-fast);
-      gap: 5px;
+      overflow: hidden;      /* keeps the closed label from poking out */
+      white-space: nowrap;
+      transition: filter var(--transition-fast), padding 0.3s ease, min-width 0.3s ease;
       flex-shrink: 0;
     }
 
+    /*
+      The wider min-width and padding on hover are what make the short
+      names move too. "Reel" and "Work" already fit inside 62px, so
+      swapping the label alone would leave those pills sitting still while
+      the longer ones stretched. Raising min-width to 78px gives every
+      pill the same nudge; the long names simply overshoot it, sized by
+      their own text.
+    */
     .side-pill:hover {
       filter: brightness(1.5);
-      transform: scaleX(1.05);
+      min-width: 78px;
+      padding-left: 12px;
+      padding-right: 12px;
     }
 
     .side-pill--work { background: var(--color-gold); }
@@ -190,6 +227,8 @@
     .side-pill--weapons { background: var(--color-cyan); }  /* Weapon designs */
     .side-pill--wsys    { background: var(--color-gold); }  /* Weapon systems */
     .side-pill--uefn { background: var(--color-coral); }  /* UEFN ambience */
+    /* Brighter gold marks the page you are already on */
+    .side-pill--about { background: var(--color-gold-bright); }
 
     .side-pill-label {
       font-family: var(--font-mono);
@@ -199,6 +238,26 @@
       text-transform: uppercase;
       color: var(--color-bg);
       line-height: 1;
+      display: block;
+      overflow: hidden;
+      white-space: nowrap;
+      transition: max-width 0.3s ease, opacity 0.2s ease;
+    }
+
+    /* Short form — shown at rest, closes on hover */
+    .side-pill-abbr { max-width: 120px; opacity: 1; }
+    .side-pill:hover .side-pill-abbr { max-width: 0; opacity: 0; }
+
+    /* Full page name — closed at rest, opens on hover */
+    .side-pill-full { max-width: 0; opacity: 0; }
+    .side-pill:hover .side-pill-full { max-width: 200px; opacity: 1; }
+
+    /*
+      Anyone who has asked their system to reduce motion gets the same
+      label swap with no sliding.
+    */
+    @media (prefers-reduced-motion: reduce) {
+      .side-pill-label { transition: none; }
     }
 
     /* side-pill-icon removed — no dash inside pills */
@@ -852,42 +911,60 @@
   <section class="hero" aria-label="Introduction">
 
     <!-- Left sidebar nav pills -->
+    <!--
+      These pills mirror the top navigation one for one — same pages, same
+      order. If you add a page to the nav, add it here too.
+
+      Each pill holds two labels: the short form shown at rest, and the
+      full page name that opens out on hover.
+
+      The whole sidebar is aria-hidden because it repeats links the nav
+      already provides, so screen readers would otherwise read every page
+      name twice. tabindex="-1" goes with that: a link hidden from screen
+      readers must not be reachable by tab either, or keyboard users land
+      on something their screen reader cannot announce. The nav above
+      still reaches all of these pages by keyboard.
+    -->
     <aside class="hero-sidebar" aria-hidden="true">
-      <a href="pages/reel.html"        class="side-pill side-pill--reel" title="Reel">
-        <div class="side-pill-icon"></div>
-        <span class="side-pill-label">Reel</span>
+      <a href="index.html" class="side-pill side-pill--about" title="About" tabindex="-1">
+        <span class="side-pill-label side-pill-abbr">ABT</span>
+        <span class="side-pill-label side-pill-full">About</span>
       </a>
-      <a href="pages/disciplines.html" class="side-pill side-pill--disc" title="Disciplines">
-        <div class="side-pill-icon"></div>
-        <span class="side-pill-label">Skills</span>
+      <a href="pages/reel.html" class="side-pill side-pill--reel" title="Reel" tabindex="-1">
+        <span class="side-pill-label side-pill-abbr">REEL</span>
+        <span class="side-pill-label side-pill-full">Reel</span>
       </a>
-      <a href="pages/ue.html"          class="side-pill side-pill--ue" title="UE dev log">
-        <div class="side-pill-icon"></div>
-        <span class="side-pill-label">UE</span>
+      <a href="pages/disciplines.html" class="side-pill side-pill--disc" title="Disciplines" tabindex="-1">
+        <span class="side-pill-label side-pill-abbr">DISC</span>
+        <span class="side-pill-label side-pill-full">Disciplines</span>
       </a>
-      <a href="pages/uefn.html"        class="side-pill side-pill--uefn" title="UEFN ambience">
-        <div class="side-pill-icon"></div>
-        <span class="side-pill-label">UEFN</span>
+      <a href="pages/ue.html" class="side-pill side-pill--ue" title="UE" tabindex="-1">
+        <span class="side-pill-label side-pill-abbr">UE</span>
+        <span class="side-pill-label side-pill-full">UE</span>
       </a>
-      <a href="pages/verse.html"       class="side-pill side-pill--verse" title="Verse notes">
-        <div class="side-pill-icon"></div>
-        <span class="side-pill-label">Verse</span>
+      <a href="pages/uefn.html" class="side-pill side-pill--uefn" title="UEFN" tabindex="-1">
+        <span class="side-pill-label side-pill-abbr">UEFN</span>
+        <span class="side-pill-label side-pill-full">UEFN</span>
       </a>
-      <a href="pages/weapons.html"     class="side-pill side-pill--weapons" title="Weapon designs">
-        <div class="side-pill-icon"></div>
-        <span class="side-pill-label">Designs</span>
+      <a href="pages/verse.html" class="side-pill side-pill--verse" title="Verse" tabindex="-1">
+        <span class="side-pill-label side-pill-abbr">VERS</span>
+        <span class="side-pill-label side-pill-full">Verse</span>
       </a>
-      <a href="pages/weapon-systems.html" class="side-pill side-pill--wsys" title="Weapon systems">
-        <div class="side-pill-icon"></div>
-        <span class="side-pill-label">Systems</span>
+      <a href="pages/weapons.html" class="side-pill side-pill--weapons" title="Weapon Designs" tabindex="-1">
+        <span class="side-pill-label side-pill-abbr">WDES</span>
+        <span class="side-pill-label side-pill-full">Weapon Designs</span>
       </a>
-      <a href="pages/work.html"        class="side-pill side-pill--work" title="Work">
-        <div class="side-pill-icon"></div>
-        <span class="side-pill-label">Work</span>
+      <a href="pages/weapon-systems.html" class="side-pill side-pill--wsys" title="Weapon Systems" tabindex="-1">
+        <span class="side-pill-label side-pill-abbr">WSYS</span>
+        <span class="side-pill-label side-pill-full">Weapon Systems</span>
       </a>
-      <a href="pages/contact.html"     class="side-pill side-pill--cont" title="Contact">
-        <div class="side-pill-icon"></div>
-        <span class="side-pill-label">Contact</span>
+      <a href="pages/work.html" class="side-pill side-pill--work" title="Work" tabindex="-1">
+        <span class="side-pill-label side-pill-abbr">WORK</span>
+        <span class="side-pill-label side-pill-full">Work</span>
+      </a>
+      <a href="pages/contact.html" class="side-pill side-pill--cont" title="Contact" tabindex="-1">
+        <span class="side-pill-label side-pill-abbr">CONT</span>
+        <span class="side-pill-label side-pill-full">Contact</span>
       </a>
       <div class="lbar"></div>
       <div class="lelbow" id="scrollTop"></div>
