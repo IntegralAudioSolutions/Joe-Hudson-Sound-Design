@@ -509,15 +509,24 @@
 
     <main class="project-content" id="main-content">
 
-      <!-- Full-width 16:9 video — matches Absolute Doom layout -->
+      <!--
+        Full-width 16:9 video — matches Absolute Doom layout.
+
+        loop=1 needs playlist= set to the same video id or it does
+        nothing for a single video. That is a YouTube quirk, not a typo.
+        No autoplay: browsers only allow it on muted video, and a silent
+        clip is no use on a sound design page.
+      -->
       <div class="project-video-top">
         <div class="video-wrapper">
-          <div class="video-placeholder">
-            <div class="video-play"></div>
-            <p class="video-label">Video — to be added</p>
-          </div>
+          <iframe
+            src="https://www.youtube.com/embed/MFEZ6yVAyKQ?enablejsapi=1&amp;loop=1&amp;playlist=MFEZ6yVAyKQ&amp;controls=1&amp;rel=0&amp;playsinline=1&amp;modestbranding=1"
+            title="Mancake Syrup Slinger emote — Fortnite C2S6 Primal sound design by Joe Hudson"
+            allow="encrypted-media; picture-in-picture; fullscreen"
+            allowfullscreen>
+          </iframe>
         </div>
-        <p class="video-caption">// Fortnite C2S6 — Primal &nbsp;&middot;&nbsp; Audio Designer</p>
+        <p class="video-caption">// Mancake — Syrup Slinger &nbsp;&middot;&nbsp; Fortnite C2S6 Primal &nbsp;&middot;&nbsp; Audio Designer</p>
       </div>
 
       <!-- Body copy, full width, matching the video's edges -->
