@@ -172,7 +172,13 @@
         these and the gap above and below the text grows with them.
       */
       padding: 8px 0 0 5px;
-      gap: 4px;
+      /*
+        3px, not 4px. An eleventh pill was added for Emotes, and since
+        this column sets the hero's minimum height, the extra pill would
+        otherwise have reopened the gap above and below the hero text by
+        about 13px. Taking a pixel off each gap pays for it.
+      */
+      gap: 3px;
     }
 
     /*
@@ -235,6 +241,7 @@
     .side-pill--weapons { background: var(--color-cyan); }  /* Weapon designs */
     .side-pill--wsys    { background: var(--color-gold); }  /* Weapon systems */
     .side-pill--uefn { background: var(--color-coral); }  /* UEFN ambience */
+    .side-pill--emot { background: var(--color-purp); }   /* Emotes */
     /* Brighter gold marks the page you are already on */
     .side-pill--about { background: var(--color-gold-bright); }
 
@@ -915,6 +922,7 @@
       <a href="pages/verse.html"       class="nav-link">Verse</a>
       <a href="pages/weapons.html" class="nav-link">Weapon Designs</a>
       <a href="pages/weapon-systems.html" class="nav-link">Weapon Systems</a>
+      <a href="pages/emotes.html" class="nav-link">Emotes</a>
       <a href="pages/work.html"        class="nav-link">Work</a>
       <a href="pages/contact.html"     class="nav-link">Contact</a>
     </nav>
@@ -971,6 +979,10 @@
       <a href="pages/weapon-systems.html" class="side-pill side-pill--wsys" title="Weapon Systems" tabindex="-1">
         <span class="side-pill-label side-pill-abbr">WSYS</span>
         <span class="side-pill-label side-pill-full">Weapon Systems</span>
+      </a>
+      <a href="pages/emotes.html" class="side-pill side-pill--emot" title="Emotes" tabindex="-1">
+        <span class="side-pill-label side-pill-abbr">EMOT</span>
+        <span class="side-pill-label side-pill-full">Emotes</span>
       </a>
       <a href="pages/work.html" class="side-pill side-pill--work" title="Work" tabindex="-1">
         <span class="side-pill-label side-pill-abbr">WORK</span>
@@ -1058,7 +1070,7 @@
 
       <div class="index-reel-labelrow">
         <span class="index-reel-label" id="reelLabel">// Primary Demo Reel &nbsp;·&nbsp; World Building &amp; SFX Design</span>
-        <span class="reel-counter" id="reelCounter">1 / 2</span>
+        <span class="reel-counter" id="reelCounter">1 / 3</span>
       </div>
 
       <!--
@@ -1781,6 +1793,12 @@
         id:    'SCQXQxTL2_A',
         title: 'MS_WD_Fire_Master firing in the greybox test level',
         label: '// Weapon Systems  ·  MS_WD_Fire_Master In The Test Level',
+        loop:  true
+      },
+      {
+        id:    'MFEZ6yVAyKQ',
+        title: 'Fortnite emote sound design — Joe Hudson',
+        label: '// Emotes  ·  Fortnite Emote Sound Design',
         loop:  true
       }
     ];
