@@ -163,8 +163,16 @@
         centred version had it: 72px sidebar minus a 62px pill = 5px each side.
       */
       align-items: flex-start;
-      padding: 16px 0 0 5px;
-      gap: 8px;
+      /*
+        Tight padding and gap here matter more than they look. The hero is
+        a two-column grid with an automatic row height, so the row ends up
+        as tall as its tallest column — and that is this one, not the text.
+        Ten pills plus the elbow set a floor on the hero's height, and the
+        text column then sits centred in whatever is left over. Loosen
+        these and the gap above and below the text grows with them.
+      */
+      padding: 8px 0 0 5px;
+      gap: 4px;
     }
 
     /*
@@ -194,7 +202,7 @@
       align-items: center;
       justify-content: center;
       border-radius: 4px;
-      padding: 10px 4px;
+      padding: 6px 4px;
       cursor: pointer;
       text-decoration: none;
       overflow: hidden;      /* keeps the closed label from poking out */
@@ -268,7 +276,13 @@
       flex: 1;
       background: rgba(212,172,80,0.1);
       border-radius: 3px;
-      min-height: 20px;
+      /*
+        No min-height. This bar is a spacer that stretches to fill
+        whatever room is left in the sidebar, so a minimum on it was
+        adding 20px to the hero's floor for no visual gain. At flex: 1 it
+        still fills any slack that is there.
+      */
+      min-height: 0;
     }
 
     .lelbow {
