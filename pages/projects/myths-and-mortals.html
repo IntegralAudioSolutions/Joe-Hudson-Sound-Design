@@ -285,6 +285,28 @@
       letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 10px;
     }
     .project-detail-text { font-size: 13px; color: var(--color-text-dim); line-height: 1.75; }
+
+    /*
+      Spacing between consecutive paragraphs in a detail block. The page
+      resets paragraph margins, so without this, two paragraphs in a row
+      run straight into each other with no gap. Only adjacent ones are
+      affected, so a section with a single paragraph is unchanged.
+    */
+    .project-detail-text + .project-detail-text { margin-top: var(--space-md); }
+
+    /*
+      Sub-heading inside a section, for breaking long notes into topics.
+      Same rules as absolute-doom.html — worth lifting both into
+      style.css if a third page ends up needing them.
+    */
+    .project-subhead {
+      font-family: var(--font-mono);
+      font-size: 9px;
+      color: var(--color-gold);
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      margin: var(--space-lg) 0 8px;
+    }
     .project-keyart {
       width: 100%; aspect-ratio: 16 / 9; object-fit: cover;
       border-radius: 2px; border: 1px solid rgba(255,255,255,0.08);
@@ -479,7 +501,14 @@
 
           <div>
             <p class="project-section-label">// Scope &amp; Responsibilities</p>
-            <p class="project-detail-text">Detailed project notes to be added.</p>
+
+            <p class="project-subhead">The underworld biome</p>
+
+            <p class="project-detail-text">The underworld biome was the real challenge in delivery. It was full of ruin-like structures and temples, all of them open to the surrounding biome, which was deserted rocky wasteland. For the interiors and exteriors to feel cohesive and connected to one another, I had to separate the ground textures — dust and rock — from the wind. The wind loops needed to cross-pollinate the interior and exterior ambient volumes and be controlled separately in terms of volume, irrespective of the usual indoor and outdoor sound classes we used to control the crossfade between spaces.</p>
+
+            <p class="project-detail-text">All of the winds for morning, day, evening and night therefore needed to be designed separately from the outset. Each was delivered on its own mix branch within the sound cue, layered with the stone interior small, medium, large and corridor wave assets and labelled as IntExt cues, as well as being mixed with the external ground textures for morning, day, evening and night, so that nothing felt out of place.</p>
+
+            <p class="project-detail-text">The structures themselves were always evolving throughout the sprint, so it was important, as always, to stay agile and respond to changes as soon as they arose, reshaping the geometry by hand each time.</p>
           </div>
 
           <div>
