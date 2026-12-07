@@ -531,9 +531,15 @@
       <!-- Copied word for word from pages/projects/save-the-world.html -->
       <div class="weapon-block" id="zapotron">
       <!-- ============================================================
-           ZAPOTRON WEAPON AUDIO (2021), grouped in the
-           order the sounds fire: trigger, charge, whine, barrel spin,
-           charge hit, shot. MP3 previews live in assets/audio/zapotron/.
+           ZAPOTRON WEAPON AUDIO (2021).
+
+           Deliberately in REVERSE firing order: shot, charge hit, barrel
+           spin, whine, charge, trigger. The payoff sounds lead, so a
+           visitor who plays only the first one hears the best of it
+           rather than the quiet trigger click. Within each group the
+           takes stay in their own numbered order.
+
+           MP3 previews live in assets/audio/zapotron/.
            ============================================================ -->
       <section class="sound-showcase" aria-label="Sound design examples">
         <div class="section-header">
@@ -557,31 +563,25 @@
 
         <div class="sound-cols">
           <div class="sound-group">
-            <p class="sound-group-title">// Trigger</p>
+            <p class="sound-group-title">// Shot</p>
             <div class="sound-grid">
               <div class="sound-item">
-                <span class="sound-item-label">Trigger 01</span>
-                <audio controls preload="none" src="../assets/audio/zapotron/rifle-amr-electric-trigger-01.mp3"></audio>
+                <span class="sound-item-label">Shot 01</span>
+                <audio controls preload="none" src="../assets/audio/zapotron/rifle-amr-electric-shot-01.mp3"></audio>
+              </div>
+              <div class="sound-item">
+                <span class="sound-item-label">Shot 02</span>
+                <audio controls preload="none" src="../assets/audio/zapotron/rifle-amr-electric-shot-02.mp3"></audio>
               </div>
             </div>
           </div>
 
           <div class="sound-group">
-            <p class="sound-group-title">// Charge</p>
+            <p class="sound-group-title">// Charge Hit</p>
             <div class="sound-grid">
               <div class="sound-item">
-                <span class="sound-item-label">Charge 01</span>
-                <audio controls preload="none" src="../assets/audio/zapotron/rifle-amr-electric-charge-01.mp3"></audio>
-              </div>
-            </div>
-          </div>
-
-          <div class="sound-group">
-            <p class="sound-group-title">// Charge Whine</p>
-            <div class="sound-grid">
-              <div class="sound-item">
-                <span class="sound-item-label">Charge Whine 01</span>
-                <audio controls preload="none" src="../assets/audio/zapotron/rifle-amr-electric-charge-whine-01.mp3"></audio>
+                <span class="sound-item-label">Charge Hit 01</span>
+                <audio controls preload="none" src="../assets/audio/zapotron/rifle-amr-electric-charge-hit-01.mp3"></audio>
               </div>
             </div>
           </div>
@@ -601,25 +601,31 @@
           </div>
 
           <div class="sound-group">
-            <p class="sound-group-title">// Charge Hit</p>
+            <p class="sound-group-title">// Charge Whine</p>
             <div class="sound-grid">
               <div class="sound-item">
-                <span class="sound-item-label">Charge Hit 01</span>
-                <audio controls preload="none" src="../assets/audio/zapotron/rifle-amr-electric-charge-hit-01.mp3"></audio>
+                <span class="sound-item-label">Charge Whine 01</span>
+                <audio controls preload="none" src="../assets/audio/zapotron/rifle-amr-electric-charge-whine-01.mp3"></audio>
               </div>
             </div>
           </div>
 
           <div class="sound-group">
-            <p class="sound-group-title">// Shot</p>
+            <p class="sound-group-title">// Charge</p>
             <div class="sound-grid">
               <div class="sound-item">
-                <span class="sound-item-label">Shot 01</span>
-                <audio controls preload="none" src="../assets/audio/zapotron/rifle-amr-electric-shot-01.mp3"></audio>
+                <span class="sound-item-label">Charge 01</span>
+                <audio controls preload="none" src="../assets/audio/zapotron/rifle-amr-electric-charge-01.mp3"></audio>
               </div>
+            </div>
+          </div>
+
+          <div class="sound-group">
+            <p class="sound-group-title">// Trigger</p>
+            <div class="sound-grid">
               <div class="sound-item">
-                <span class="sound-item-label">Shot 02</span>
-                <audio controls preload="none" src="../assets/audio/zapotron/rifle-amr-electric-shot-02.mp3"></audio>
+                <span class="sound-item-label">Trigger 01</span>
+                <audio controls preload="none" src="../assets/audio/zapotron/rifle-amr-electric-trigger-01.mp3"></audio>
               </div>
             </div>
           </div>
