@@ -1515,3 +1515,32 @@ h1, h2, h3 {
 @media (max-width: 700px) {
   .poi-grid { grid-template-columns: 1fr; }
 }
+
+/* ================================================================
+   PROJECT PAGE — WRITTEN NOTES
+   Two rules for the prose in Scope & Responsibilities. Both existed
+   already, pasted into seven separate project pages; they live here
+   now so a new page gets them without another copy. The pages that
+   still carry their own identical copy are harmless and can be
+   cleaned out whenever those files are next touched.
+================================================================ */
+
+/*
+   Sub-heading inside a section, for breaking long notes into topics.
+*/
+.project-subhead {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: var(--color-gold);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin: var(--space-lg) 0 8px;
+}
+
+/*
+   Space between consecutive paragraphs. The project pages reset
+   paragraph margins, so without this two paragraphs in a row run
+   straight into each other. Only adjacent ones are affected, so a
+   section holding a single paragraph is unchanged.
+*/
+.project-detail-text + .project-detail-text { margin-top: var(--space-md); }
