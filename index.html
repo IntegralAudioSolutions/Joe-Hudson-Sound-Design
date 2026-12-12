@@ -898,6 +898,26 @@
       }
     }
 
+    /* ── SERVICES: "What I can do for your game" ── */
+    /* Same gold sidebar column as the sections above and below */
+    .services { display: grid; grid-template-columns: var(--sidebar-width) 1fr; border-bottom: 2px solid var(--color-gold); }
+    .services-sidebar { background: var(--color-bg-nav); border-right: 2px solid var(--color-gold); }
+    .services-content { padding: var(--space-xl); }
+    /* Three cards side by side on a computer */
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 1200px; }
+    .service-card { background: var(--color-bg-surface); border: 1px solid var(--color-gold-border); padding: 18px; }
+    .service-card h3 { font-size: 14px; font-weight: 600; color: var(--color-gold-bright); margin-bottom: 8px; }
+    .service-card p { font-size: 13px; color: var(--color-text-muted); line-height: 1.7; }
+    .services-availability { font-size: 13px; color: var(--color-text); margin: var(--space-lg) 0 12px; }
+
+    /* Tablet and phone: the cards stack */
+    @media (max-width: 900px) { .services-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 600px) {
+      .services { grid-template-columns: 1fr; }
+      .services-sidebar { display: none; }
+      .services-content { padding: var(--space-md); }
+    }
+
   </style>
 </head>
 
@@ -1103,6 +1123,38 @@
 
     </div>
   </div>
+
+
+  <!-- SERVICES -->
+  <section class="services" aria-labelledby="servicesTitle">
+    <div class="services-sidebar" aria-hidden="true"></div>
+    <div class="services-content">
+
+      <div class="section-header" style="margin-bottom: var(--space-lg)">
+        <h2 class="section-tag" id="servicesTitle">What I can do for your game</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>World building audio</h3>
+          <p>Ambiences for biomes and points of interest, interior reverb and spot effects that bring a map to life.</p>
+        </div>
+        <div class="service-card">
+          <h3>Sound effects design</h3>
+          <p>Weapons, props and Foley, designed to suit your game's style.</p>
+        </div>
+        <div class="service-card">
+          <h3>Unreal Engine implementation</h3>
+          <p>MetaSounds, Blueprints and UEFN, so the audio behaves properly in the game.</p>
+        </div>
+      </div>
+
+      <p class="services-availability">Available for freelance contracts, project work and longer-term collaborations.</p>
+      <a href="pages/contact.html" class="btn btn--cyan">Tell me about your project →</a>
+
+    </div>
+  </section>
 
 
   <!-- IMAGE GRID -->
