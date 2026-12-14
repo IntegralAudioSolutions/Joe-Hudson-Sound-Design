@@ -903,14 +903,15 @@
     .services { display: grid; grid-template-columns: var(--sidebar-width) 1fr; border-bottom: 2px solid var(--color-gold); }
     .services-sidebar { background: var(--color-bg-nav); border-right: 2px solid var(--color-gold); }
     .services-content { padding: var(--space-xl); }
-    /* Three cards side by side on a computer */
-    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 1200px; }
+    /* Four cards side by side on a wide screen */
+    .services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; max-width: 1200px; }
     .service-card { background: var(--color-bg-surface); border: 1px solid var(--color-gold-border); padding: 18px; }
     .service-card h3 { font-size: 14px; font-weight: 600; color: var(--color-gold-bright); margin-bottom: 8px; }
     .service-card p { font-size: 13px; color: var(--color-text-muted); line-height: 1.7; }
     .services-availability { font-size: 13px; color: var(--color-text); margin: var(--space-lg) 0 12px; }
 
-    /* Tablet and phone: the cards stack */
+    /* Smaller laptop: two rows of two. Tablet and phone: the cards stack */
+    @media (max-width: 1200px) { .services-grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 900px) { .services-grid { grid-template-columns: 1fr; } }
     @media (max-width: 600px) {
       .services { grid-template-columns: 1fr; }
@@ -1147,6 +1148,10 @@
         <div class="service-card">
           <h3>Unreal Engine implementation</h3>
           <p>MetaSounds, Blueprints and UEFN, so the audio behaves properly in the game.</p>
+        </div>
+        <div class="service-card">
+          <h3>Game audio mixing</h3>
+          <p>Mix balancing for your game, including AI-assisted projects. I can connect through Perforce or another method, with or without new sound design.</p>
         </div>
       </div>
 
