@@ -177,8 +177,11 @@
         this column sets the hero's minimum height, the extra pill would
         otherwise have reopened the gap above and below the hero text by
         about 13px. Taking a pixel off each gap pays for it.
+
+        A twelfth pill (Dialogue) was added later. Gap now 2.5px and pill
+        padding 5.5px (see .side-pill) so the hero stays the same height.
       */
-      gap: 3px;
+      gap: 2.5px;
     }
 
     /*
@@ -208,7 +211,7 @@
       align-items: center;
       justify-content: center;
       border-radius: 4px;
-      padding: 6px 4px;
+      padding: 5.5px 4px;
       cursor: pointer;
       text-decoration: none;
       overflow: hidden;      /* keeps the closed label from poking out */
@@ -242,6 +245,7 @@
     .side-pill--wsys    { background: var(--color-gold); }  /* Weapon systems */
     .side-pill--uefn { background: var(--color-coral); }  /* UEFN ambience */
     .side-pill--emot { background: var(--color-purp); }   /* Emotes */
+    .side-pill--dial { background: var(--color-cyan); }   /* Dialogue */
     /* Brighter gold marks the page you are already on */
     .side-pill--about { background: var(--color-gold-bright); }
 
@@ -944,6 +948,7 @@
       <a href="pages/weapons.html" class="nav-link">Weapon Designs</a>
       <a href="pages/weapon-systems.html" class="nav-link">Weapon Systems</a>
       <a href="pages/emotes.html" class="nav-link">Emotes</a>
+      <a href="pages/dialogue.html" class="nav-link">Dialogue</a>
       <a href="pages/work.html"        class="nav-link">Work</a>
       <a href="pages/contact.html"     class="nav-link">Contact</a>
     </nav>
@@ -1004,6 +1009,10 @@
       <a href="pages/emotes.html" class="side-pill side-pill--emot" title="Emotes" tabindex="-1">
         <span class="side-pill-label side-pill-abbr">EMOT</span>
         <span class="side-pill-label side-pill-full">Emotes</span>
+      </a>
+      <a href="pages/dialogue.html" class="side-pill side-pill--dial" title="Dialogue" tabindex="-1">
+        <span class="side-pill-label side-pill-abbr">DIAL</span>
+        <span class="side-pill-label side-pill-full">Dialogue</span>
       </a>
       <a href="pages/work.html" class="side-pill side-pill--work" title="Work" tabindex="-1">
         <span class="side-pill-label side-pill-abbr">WORK</span>
