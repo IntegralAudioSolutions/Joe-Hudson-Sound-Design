@@ -332,6 +332,14 @@
       flex-shrink: 0;
     }
     .ribbon-img:hover { filter: saturate(1.0) brightness(1.0); }
+
+    /*
+      Every ribbon image is forced to 16:9 and cropped to fill, which
+      suits a landscape screenshot but takes a slice out of the middle
+      of a portrait one — on character art that means losing the head.
+      This pins those to the top of the frame instead.
+    */
+    .ribbon-img--top { object-position: top; }
     /* Responsive */
     @media (max-width: 900px) {
       .project-body-grid { grid-template-columns: 1fr; }
@@ -517,13 +525,63 @@
 
   <!-- Screenshot / character ribbon -->
   <section class="ribbon-section" aria-label="Project screenshots">
-    <p class="ribbon-label">// Key Art &nbsp;&middot;&nbsp; Cuphead</p>
+    <p class="ribbon-label">// Key Art &amp; Screens &nbsp;&middot;&nbsp; Cuphead</p>
     <div class="ribbon-track-wrap">
       <div class="ribbon-track" role="list" aria-label="Scrolling project screenshots">
+        <!--
+          No loading="lazy" on these. The track is far wider than the
+          screen and slides past on a CSS animation, so most images sit
+          outside the viewport and a lazy one can still be blank when it
+          scrolls into view. The duplicate set costs no extra download —
+          same URLs, so the browser serves them from cache.
+
+          Set 2 below is an exact copy of set 1. The track scrolls by
+          exactly half its width, so the copy is what makes the loop
+          seamless — if you add an image to one set, add it to the other
+          or the ribbon will jump when it wraps.
+        -->
         <!-- Set 1 -->
-        <img class="ribbon-img" src="../../assets/images/cuphead-keyart.png" alt="Cuphead key art" loading="lazy" role="listitem" />
+        <img class="ribbon-img" src="../../assets/images/cuphead-keyart.png"
+             alt="Cuphead key art" role="listitem" />
+        <img class="ribbon-img" src="../../assets/images/Cuphead/Cuphead-Grim-Matchstick-Phase-3.webp"
+             alt="Grim Matchstick breathing fire at Cuphead in the rain, third phase of the boss fight" role="listitem" />
+        <img class="ribbon-img" src="../../assets/images/Cuphead/juyg23f85i221.jpg"
+             alt="The three-headed form of Grim Matchstick with Cuphead flying above the clouds" role="listitem" />
+        <img class="ribbon-img" src="../../assets/images/Cuphead/Cuphead-screenshot-dragon.webp"
+             alt="Two of the dragon heads with a chain of fireballs strung between them" role="listitem" />
+        <img class="ribbon-img" src="../../assets/images/Cuphead/Xbox_Clip_3_Screenshot_2017_10_02_03_14_47.avif"
+             alt="Cuphead on a cloud platform above a row of marching fire enemies" role="listitem" />
+        <img class="ribbon-img" src="../../assets/images/Cuphead/300px-Fire_Marchers.webp"
+             alt="Cuphead beside three fire marcher enemies, the little fire soldiers from the dragon level" role="listitem" />
+        <img class="ribbon-img ribbon-img--top" src="../../assets/images/Cuphead/GrimMatchstickTCS.webp"
+             alt="Grim Matchstick in its three-headed form above the treetops" role="listitem" />
+        <img class="ribbon-img ribbon-img--top" src="../../assets/images/Cuphead/Drag_mor.webp"
+             alt="Full-body character art of Grim Matchstick, the dragon" role="listitem" />
+        <img class="ribbon-img ribbon-img--top" src="../../assets/images/Cuphead/Cuphead_DLC.webp"
+             alt="Cuphead standing with his arms outstretched" role="listitem" />
+        <img class="ribbon-img" src="../../assets/images/Cuphead/cuphead-2-player.jpg"
+             alt="Cuphead and Mugman side by side against a red radial background" role="listitem" />
         <!-- Set 2 — duplicate for seamless loop -->
-        <img class="ribbon-img" src="../../assets/images/cuphead-keyart.png" alt="Cuphead key art" loading="lazy" role="listitem" aria-hidden="true" />
+        <img class="ribbon-img" src="../../assets/images/cuphead-keyart.png"
+             alt="Cuphead key art" role="listitem" aria-hidden="true" />
+        <img class="ribbon-img" src="../../assets/images/Cuphead/Cuphead-Grim-Matchstick-Phase-3.webp"
+             alt="Grim Matchstick breathing fire at Cuphead in the rain, third phase of the boss fight" role="listitem" aria-hidden="true" />
+        <img class="ribbon-img" src="../../assets/images/Cuphead/juyg23f85i221.jpg"
+             alt="The three-headed form of Grim Matchstick with Cuphead flying above the clouds" role="listitem" aria-hidden="true" />
+        <img class="ribbon-img" src="../../assets/images/Cuphead/Cuphead-screenshot-dragon.webp"
+             alt="Two of the dragon heads with a chain of fireballs strung between them" role="listitem" aria-hidden="true" />
+        <img class="ribbon-img" src="../../assets/images/Cuphead/Xbox_Clip_3_Screenshot_2017_10_02_03_14_47.avif"
+             alt="Cuphead on a cloud platform above a row of marching fire enemies" role="listitem" aria-hidden="true" />
+        <img class="ribbon-img" src="../../assets/images/Cuphead/300px-Fire_Marchers.webp"
+             alt="Cuphead beside three fire marcher enemies, the little fire soldiers from the dragon level" role="listitem" aria-hidden="true" />
+        <img class="ribbon-img ribbon-img--top" src="../../assets/images/Cuphead/GrimMatchstickTCS.webp"
+             alt="Grim Matchstick in its three-headed form above the treetops" role="listitem" aria-hidden="true" />
+        <img class="ribbon-img ribbon-img--top" src="../../assets/images/Cuphead/Drag_mor.webp"
+             alt="Full-body character art of Grim Matchstick, the dragon" role="listitem" aria-hidden="true" />
+        <img class="ribbon-img ribbon-img--top" src="../../assets/images/Cuphead/Cuphead_DLC.webp"
+             alt="Cuphead standing with his arms outstretched" role="listitem" aria-hidden="true" />
+        <img class="ribbon-img" src="../../assets/images/Cuphead/cuphead-2-player.jpg"
+             alt="Cuphead and Mugman side by side against a red radial background" role="listitem" aria-hidden="true" />
       </div>
     </div>
   </section>
