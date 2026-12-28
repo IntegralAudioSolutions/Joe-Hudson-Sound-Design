@@ -515,7 +515,8 @@
 
     /*
       <picture> is only a wrapper for choosing which file to load.
-      display: contents removes its box, so the <img> inside is sized
+      display: contents removes its box, so the <source srcset="assets/images/grid/joe-hudson-studio.webp" type="image/webp" />
+            <img> inside is sized
       against the tile itself, the same as before the wrapper existed.
     */
     .grid-cell picture { display: contents; }
@@ -1226,6 +1227,7 @@
         <a href="pages/projects/disney.html" class="grid-cell" role="listitem" aria-label="Disney × Epic Games — classified">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/disney-epic-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/disney-epic-keyart.webp" type="image/webp" />
             <img src="assets/images/disney-epic-keyart.jpg" alt="Disney and Epic Games — the shared metaverse key art" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1237,6 +1239,7 @@
         <a href="pages/projects/galactic-battle.html" class="grid-cell" role="listitem" aria-label="Fortnite — Galactic Battle">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c6-galactic-battle-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c6-galactic-battle-keyart.webp" type="image/webp" />
             <img src="assets/images/c6-galactic-battle-keyart.jpg" alt="Fortnite — Galactic Battle" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1248,6 +1251,7 @@
         <a href="pages/projects/fortnite-og.html" class="grid-cell" role="listitem" aria-label="Fortnite OG">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c4s5-fortnite-og-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c4s5-fortnite-og-keyart.webp" type="image/webp" />
             <img src="assets/images/c4s5-fortnite-og-keyart.jpg" alt="Fortnite OG" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1259,6 +1263,7 @@
         <a href="pages/projects/ballistic.html" class="grid-cell" role="listitem" aria-label="Ballistic (UEFN)">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/ballistic-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/ballistic-keyart.webp" type="image/webp" />
             <img src="assets/images/ballistic-keyart.jpg" alt="Ballistic — UEFN" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1270,6 +1275,7 @@
         <a href="pages/projects/simpsons.html" class="grid-cell" role="listitem" aria-label="Fortnite — The Simpsons">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c6s2-simpsons-season-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c6s2-simpsons-season-keyart.webp" type="image/webp" />
             <img src="assets/images/c6s2-simpsons-season-keyart.jpg" alt="Fortnite — The Simpsons" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1283,6 +1289,7 @@
         <a href="pages/projects/alyx.html" class="grid-cell" role="listitem" aria-label="Half-Life: Alyx">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/half_life_alyx-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/half_life_alyx-keyart.webp" type="image/webp" />
             <img src="assets/images/half_life_alyx-keyart.jpg" alt="Half-Life: Alyx" width="480" height="270" loading="lazy" decoding="async" style="object-position: center top;" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1294,6 +1301,7 @@
         <a href="pages/projects/battlefield1.html" class="grid-cell" role="listitem" aria-label="Battlefield 1">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/bf1-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/bf1-keyart.webp" type="image/webp" />
             <img src="assets/images/bf1-keyart.png" alt="Battlefield 1" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1305,6 +1313,7 @@
         <a href="pages/projects/mirrorsedge.html" class="grid-cell" role="listitem" aria-label="Mirror's Edge Catalyst">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/mirrorsedge-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/mirrorsedge-keyart.webp" type="image/webp" />
             <img src="assets/images/mirrorsedge-keyart.png" alt="Mirror's Edge Catalyst" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1316,6 +1325,7 @@
         <a href="pages/projects/cuphead.html" class="grid-cell" role="listitem" aria-label="Cuphead">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/cuphead-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/cuphead-keyart.webp" type="image/webp" />
             <img src="assets/images/cuphead-keyart.png" alt="Cuphead" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1327,6 +1337,7 @@
         <a href="pages/projects/ascent.html" class="grid-cell" role="listitem" aria-label="The Ascent">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/ascent-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/ascent-keyart.webp" type="image/webp" />
             <img src="assets/images/ascent-keyart.jpg" alt="The Ascent" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1338,6 +1349,7 @@
         <a href="pages/projects/marvel-powers-vr.html" class="grid-cell" role="listitem" aria-label="Marvel Powers United VR">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/marvel-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/marvel-keyart.webp" type="image/webp" />
             <img src="assets/images/marvel-keyart.png" alt="Marvel Powers United VR" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1349,6 +1361,7 @@
         <a href="pages/projects/planet-of-the-apes.html" class="grid-cell" role="listitem" aria-label="Crisis: Planet of the Apes VR">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/apes-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/apes-keyart.webp" type="image/webp" />
             <img src="assets/images/apes-keyart.png" alt="Crisis on the Planet of the Apes VR" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1360,6 +1373,7 @@
         <a href="pages/projects/mortal-kombat-11.html" class="grid-cell" role="listitem" aria-label="Mortal Kombat 11">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/mortal-kombat-11-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/mortal-kombat-11-keyart.webp" type="image/webp" />
             <img src="assets/images/mortal-kombat-11-keyart.jpg" alt="Mortal Kombat 11" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1371,6 +1385,7 @@
         <a href="pages/projects/injustice2.html" class="grid-cell" role="listitem" aria-label="Injustice 2">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/injustice2-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/injustice2-keyart.webp" type="image/webp" />
             <img src="assets/images/injustice2-keyart.jpg" alt="Injustice 2" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1386,6 +1401,7 @@
         <a href="pages/projects/super.html" class="grid-cell" role="listitem" aria-label="Fortnite C6S3 — Super">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c6s3-super-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c6s3-super-keyart.webp" type="image/webp" />
             <img src="assets/images/c6s3-super-keyart.jpg" alt="Fortnite Chapter 6 Season 3 — Super" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1397,6 +1413,7 @@
         <a href="pages/projects/hunters.html" class="grid-cell" role="listitem" aria-label="Fortnite C6S1 — Oni Hunters">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c6s1-oni-hunters-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c6s1-oni-hunters-keyart.webp" type="image/webp" />
             <img src="assets/images/c6s1-oni-hunters-keyart.jpg" alt="Fortnite Chapter 6 Season 1" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1408,6 +1425,7 @@
         <a href="pages/projects/lawless.html" class="grid-cell" role="listitem" aria-label="Fortnite C6S2 — Lawless">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c4s1-lawless-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c4s1-lawless-keyart.webp" type="image/webp" />
             <img src="assets/images/c4s1-lawless-keyart.jpg" alt="Fortnite Chapter 6 Season 2" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1419,6 +1437,7 @@
         <a href="pages/projects/chapter-2-remix.html" class="grid-cell" role="listitem" aria-label="Fortnite C5S5 — Chapter 2 Remix">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c5s5-chapter-2-remix-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c5s5-chapter-2-remix-keyart.webp" type="image/webp" />
             <img src="assets/images/c5s5-chapter-2-remix-keyart.jpg" alt="Fortnite Chapter 2 Remix" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1430,6 +1449,7 @@
         <a href="pages/projects/absolute-doom.html" class="grid-cell" role="listitem" aria-label="Fortnite — Absolute Doom">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c5s4-absolute-doom-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c5s4-absolute-doom-keyart.webp" type="image/webp" />
             <img src="assets/images/c5s4-absolute-doom-keyart.jpg" alt="Fortnite Chapter 5 Season 4 — Absolute Doom" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1441,6 +1461,7 @@
         <a href="pages/projects/wrecked.html" class="grid-cell" role="listitem" aria-label="Fortnite C5S3 — Wrecked">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c5s4-Wrecked-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c5s4-Wrecked-keyart.webp" type="image/webp" />
             <img src="assets/images/c5s4-Wrecked-keyart.jpg" alt="Fortnite Chapter 5 Season 3" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1452,6 +1473,7 @@
         <a href="pages/projects/myths-and-mortals.html" class="grid-cell" role="listitem" aria-label="Fortnite — Myths and Mortals">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c5s2-myths-and-mortals-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c5s2-myths-and-mortals-keyart.webp" type="image/webp" />
             <img src="assets/images/c5s2-myths-and-mortals-keyart.jpg" alt="Fortnite Chapter 5 Season 2" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1463,6 +1485,7 @@
         <a href="pages/projects/underground.html" class="grid-cell" role="listitem" aria-label="Fortnite C5S1 — Underground">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c5s1-underground-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c5s1-underground-keyart.webp" type="image/webp" />
             <img src="assets/images/c5s1-underground-keyart.jpg" alt="Fortnite Chapter 5 Season 1" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1474,6 +1497,7 @@
         <a href="pages/projects/wilds.html" class="grid-cell" role="listitem" aria-label="Fortnite C4S3 — Wilds">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c4s3-Wilds-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c4s3-Wilds-keyart.webp" type="image/webp" />
             <img src="assets/images/c4s3-Wilds-keyart.jpg" alt="Fortnite Chapter 4 Season 3" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1485,6 +1509,7 @@
         <a href="pages/projects/mega.html" class="grid-cell" role="listitem" aria-label="Fortnite C4S2 — Mega">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c4s2-mega-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c4s2-mega-keyart.webp" type="image/webp" />
             <img src="assets/images/c4s2-mega-keyart.jpg" alt="Fortnite Chapter 4 Season 2" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1496,6 +1521,7 @@
         <a href="pages/projects/chapter4-launch.html" class="grid-cell" role="listitem" aria-label="Fortnite — Chapter 4 Launch">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c4s1-chapter4-launch-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c4s1-chapter4-launch-keyart.webp" type="image/webp" />
             <img src="assets/images/c4s1-chapter4-launch-keyart.jpg" alt="Fortnite Chapter 4 Launch" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1507,6 +1533,7 @@
         <a href="pages/projects/paradise.html" class="grid-cell" role="listitem" aria-label="Fortnite C3S4 — Paradise">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c3s4-paradise-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c3s4-paradise-keyart.webp" type="image/webp" />
             <img src="assets/images/c3s4-paradise-keyart.jpg" alt="Fortnite Chapter 3 Season 4" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1518,6 +1545,7 @@
         <a href="pages/projects/vibin.html" class="grid-cell" role="listitem" aria-label="Fortnite C3S3 — Vibin'">  
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c3s3-vibin-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c3s3-vibin-keyart.webp" type="image/webp" />
             <img src="assets/images/c3s3-vibin-keyart.jpg" alt="Fortnite Chapter 3 Season 3" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1529,6 +1557,7 @@
         <a href="pages/projects/resistance.html" class="grid-cell" role="listitem" aria-label="Fortnite C3S2 — Resistance">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c3s2-resistance-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c3s2-resistance-keyart.webp" type="image/webp" />
             <img src="assets/images/c3s2-resistance-keyart.jpg" alt="Fortnite Chapter 3 Season 2" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1540,6 +1569,7 @@
         <a href="pages/projects/cubed.html" class="grid-cell" role="listitem" aria-label="Fortnite C2S8 — Cubed">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c2s8-cubed-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c2s8-cubed-keyart.webp" type="image/webp" />
             <img src="assets/images/c2s8-cubed-keyart.jpg" alt="Fortnite Chapter 2 Season 8" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1551,6 +1581,7 @@
         <a href="pages/projects/invasion.html" class="grid-cell" role="listitem" aria-label="Fortnite C2S7 — Invasion">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c2s7-invasion-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c2s7-invasion-keyart.webp" type="image/webp" />
             <img src="assets/images/c2s7-invasion-keyart.jpg" alt="Fortnite Chapter 2 Season 7" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1562,6 +1593,7 @@
         <a href="pages/projects/primal.html" class="grid-cell" role="listitem" aria-label="Fortnite C2S6 — Primal">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c2s6-primal-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c2s6-primal-keyart.webp" type="image/webp" />
             <img src="assets/images/c2s6-primal-keyart.jpg" alt="Fortnite Chapter 2 Season 6" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1573,6 +1605,7 @@
         <a href="pages/projects/zero-point.html" class="grid-cell" role="listitem" aria-label="Fortnite C2S5 — Zero Point">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c2s5-zero-point-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c2s5-zero-point-keyart.webp" type="image/webp" />
             <img src="assets/images/c2s5-zero-point-keyart.jpg" alt="Fortnite Chapter 2 Season 5" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1584,6 +1617,7 @@
         <a href="pages/projects/fortnitemares.html" class="grid-cell" role="listitem" aria-label="Fortnite C2S4 — Fortnitemares">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c2s4-fortnitemares-2020-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c2s4-fortnitemares-2020-keyart.webp" type="image/webp" />
             <img src="assets/images/c2s4-fortnitemares-2020-keyart.jpg" alt="Fortnite Chapter 2 Season 4" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1595,6 +1629,7 @@
         <a href="pages/projects/splash.html" class="grid-cell" role="listitem" aria-label="Fortnite C2S3 — Splash">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c2s3-splash-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c2s3-splash-keyart.webp" type="image/webp" />
             <img src="assets/images/c2s3-splash-keyart.jpg" alt="Fortnite Chapter 2 Season 3" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1606,6 +1641,7 @@
         <a href="pages/projects/top-secret.html" class="grid-cell" role="listitem" aria-label="Fortnite C2S2 — Top Secret">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c2s2-top-secret-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c2s2-top-secret-keyart.webp" type="image/webp" />
             <img src="assets/images/c2s2-top-secret-keyart.jpg" alt="Fortnite Chapter 2 Season 2" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1617,6 +1653,7 @@
         <a href="pages/projects/paragon.html" class="grid-cell" role="listitem" aria-label="Paragon">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/paragon-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/paragon-keyart.webp" type="image/webp" />
             <img src="assets/images/paragon-keyart.png" alt="Paragon" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1628,6 +1665,7 @@
         <a href="pages/projects/c2s2.html" class="grid-cell" role="listitem" aria-label="Fortnite Save the World — Hexsylvania Dungeons">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/c2s2-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/c2s2-keyart.webp" type="image/webp" />
             <img src="assets/images/c2s2-keyart.jpg" alt="Fortnite Save the World — Hexsylvania Dungeons" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1639,6 +1677,7 @@
         <a href="pages/projects/save-the-world.html" class="grid-cell" role="listitem" aria-label="Fortnite Save the World">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/fnstw-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/fnstw-keyart.webp" type="image/webp" />
             <img src="assets/images/fnstw-keyart.jpg" alt="Fortnite Save the World" width="480" height="270" loading="lazy" decoding="async" style="object-position: top;" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1650,6 +1689,7 @@
         <a href="pages/projects/fortnite-br.html" class="grid-cell" role="listitem" aria-label="Fortnite Battle Royale">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/fnbr-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/fnbr-keyart.webp" type="image/webp" />
             <img src="assets/images/fnbr-keyart.jpg" alt="Fortnite Battle Royale" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1663,6 +1703,7 @@
         <a href="pages/projects/smoke-and-sacrifice.html" class="grid-cell" role="listitem" aria-label="Smoke and Sacrifice">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/smoke-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/smoke-keyart.webp" type="image/webp" />
             <img src="assets/images/smoke-keyart.png" alt="Smoke and Sacrifice" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1674,6 +1715,7 @@
         <a href="pages/projects/mars-2030.html" class="grid-cell" role="listitem" aria-label="Mars 2030">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/mars2030-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/Mars%202030_Keyart_616x353.webp" type="image/webp" />
             <img src="assets/images/Mars 2030_Keyart_616x353.jpg" alt="Mars 2030" width="480" height="270" loading="lazy" decoding="async" />
           </picture>
           <div class="grid-cell-overlay">
@@ -1685,6 +1727,7 @@
         <a href="pages/projects/nfs-most-wanted.html" class="grid-cell" role="listitem" aria-label="Need for Speed: Most Wanted">
           <picture>
             <source media="(max-width: 900px)" srcset="assets/images/thumbs/nfs-most-wanted-keyart.webp" type="image/webp" />
+            <source srcset="assets/images/grid/nfs-most-wanted-keyart.webp" type="image/webp" />
             <img src="assets/images/nfs-most-wanted-keyart.jpg" alt="Need for Speed: Most Wanted" width="480" height="270" loading="lazy" decoding="async" style="object-position: top;" />
           </picture>
           <div class="grid-cell-overlay">
